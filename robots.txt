@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://sanjeevaniaihealthcare-gif.github.io
+Sitemap: https://sanjeevaniaihealthcare-gif.github.io/sitemap.xml
